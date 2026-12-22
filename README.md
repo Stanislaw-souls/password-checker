@@ -1,27 +1,29 @@
 # Password Checker (GUI)
 
-**Opis projektu:**  
-Prosty program w Pythonie, który sprawdza siłę hasła.  
-Użytkownik wpisuje hasło w polu tekstowym, a program ocenia jego jakość i wyświetla komunikat.
+Prosta aplikacja desktopowa w Pythonie i Tkinterze, która ocenia hasło według pięciu reguł i wyświetla wynik w interfejsie graficznym.
 
-**Funkcjonalności:**
-- Ocenia siłę hasła na podstawie długości i obecności cyfr.
-- Graficzny interfejs użytkownika (GUI) z wykorzystaniem Tkintera.
-- Animacja przycisku (zmiana koloru po najechaniu myszką).
-- Czytelny, kolorowy wygląd interfejsu.
+## Jak działa
 
-**Jak działa?**
-1. Wpisz hasło w pole tekstowe.
-2. Kliknij przycisk "Sprawdź".
-3. Program wyświetli komunikat o sile hasła.
+Program sprawdza długość (co najmniej 8 znaków), obecność cyfry, dużej i małej litery ASCII oraz jednego z wybranych znaków specjalnych.
 
----
-## 🚀 Technologie:
-- Python 3
-- Tkinter
-- Termcolor
+Spełnienie wszystkich reguł daje wynik „MOCNE”; brak jednej lub dwóch – „ŚREDNIE”; brak co najmniej trzech – „SŁABE”. Puste pole wywołuje ostrzeżenie. Wpisywane hasło jest maskowane.
 
----
-## 💡 Autor:
-Stanisław Bokszczanin
-https://www.linkedin.com/in/stanisław-bokszczanin-879370360/
+## Uruchomienie
+
+Wymagany jest Python 3 z dostępnym modułem Tkinter. W katalogu projektu uruchom:
+
+`python3 password_checker_gui.py`
+
+Wpisz przykładowe hasło i kliknij „Sprawdź”.
+
+## Ograniczenia
+
+To projekt edukacyjny oparty na stałych regułach, a nie pełny audyt bezpieczeństwa. Nie sprawdza haseł w bazach wycieków ani listach popularnych haseł. Wynik nie gwarantuje bezpieczeństwa hasła.
+
+## Technologie
+
+Python 3, Tkinter i moduł `re`.
+
+## Autor
+
+Stanisław Bokszczanin – [LinkedIn](https://www.linkedin.com/in/stanislaw-bokszczanin-879370360/)
